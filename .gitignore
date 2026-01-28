@@ -1,0 +1,14 @@
+dist
+node_modules
+.DS_Store
+.vscode
+.env
+*.log
+.idea
+*.iml
+coverage
+*.local
+*.cache
+*.tmp
+package-lock.json
+pnpm-lock.yaml
